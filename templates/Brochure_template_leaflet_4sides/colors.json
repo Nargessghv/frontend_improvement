@@ -1,0 +1,67 @@
+{
+  "template_name": "Brochure Template - Leaflet",
+  "colors": {
+    "primary": {
+      "name": "White",
+      "hex": "#ffffff",
+      "usage": "ALL text - headlines, body, captions (for contrast on gradient background)"
+    },
+    "secondary": {
+      "name": "Light Blue",
+      "hex": "#5bc0de",
+      "usage": "Accent icons, checkmarks, highlights only"
+    },
+    "text": {
+      "body": {
+        "name": "White",
+        "hex": "#ffffff",
+        "usage": "ALL body text - must be white for brochure overlay"
+      },
+      "heading": {
+        "name": "White",
+        "hex": "#ffffff",
+        "usage": "ALL headings - must be white for brochure overlay"
+      }
+    },
+    "background": {
+      "body": {
+        "name": "Transparent",
+        "value": "transparent",
+        "usage": "CRITICAL - HTML body MUST be transparent for brochure overlay"
+      },
+      "components": {
+        "name": "Transparent",
+        "value": "transparent",
+        "usage": "ALL components MUST be transparent - no backgrounds"
+      }
+    },
+    "accent": {
+      "light_purple": {
+        "name": "Light Purple",
+        "hex": "#b19cd9",
+        "usage": "Alternative accent for icons and highlights"
+      },
+      "white_muted": {
+        "name": "White Muted",
+        "rgba": "rgba(255,255,255,0.7)",
+        "usage": "Secondary text, dividers with reduced opacity"
+      }
+    }
+  },
+  "typography": {
+    "font_family": "'Helvetica Neue', Helvetica, Arial, sans-serif",
+    "sizes": {
+      "h1": "32px",
+      "h2": "24px",
+      "h3": "20px",
+      "body": "16px",
+      "small": "14px"
+    }
+  },
+  "html_requirements": {
+    "transparency": "CRITICAL - All HTML must render as transparent PNG",
+    "no_cards": "Never use DaisyUI cards with backgrounds",
+    "white_text_only": "All text must be white (#ffffff)",
+    "no_backgrounds": "No background colors on any element"
+  }
+}
